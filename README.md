@@ -10,7 +10,7 @@ BAGUS, CURIGA, atau RUSAK. Sebagai info tambahan, alat juga
 memperkirakan kapasitansi lewat waktu isi 63%.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/kBxomyeCkbE
 
 ## Komponen
 
